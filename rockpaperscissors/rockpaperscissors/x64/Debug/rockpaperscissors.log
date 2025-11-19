@@ -1,0 +1,3 @@
+﻿  rockpaperscissors.cpp
+C:\Users\festrada\source\repos\rockpaperscissors\rockpaperscissors\rockpaperscissors.cpp(10,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  rockpaperscissors.vcxproj -> C:\Users\festrada\source\repos\rockpaperscissors\x64\Debug\rockpaperscissors.exe
